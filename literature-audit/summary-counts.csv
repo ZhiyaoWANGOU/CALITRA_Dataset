@@ -1,0 +1,65 @@
+subset,indicator,numerator,denominator,subset_papers,percent
+all,ranking metrics only,3,33,33,9.1
+all,P/R/F at a specified decision,26,33,33,78.8
+all,selection basis stated for the proposed rule,17,26,33,65.4
+all,explicitly reports selection on evaluation data for the proposed rule,4,26,33,15.4
+all,number of final proposals,9,29,33,31.0
+all,distribution of final lengths,0,33,33,0.0
+all,matched final lengths,7,31,33,22.6
+all,multiple cutoffs or depths,16,32,33,50.0
+2015–2019,ranking metrics only,1,8,8,12.5
+2015–2019,P/R/F at a specified decision,5,8,8,62.5
+2015–2019,selection basis stated for the proposed rule,4,5,8,80.0
+2015–2019,explicitly reports selection on evaluation data for the proposed rule,2,5,8,40.0
+2015–2019,number of final proposals,1,7,8,14.3
+2015–2019,distribution of final lengths,0,8,8,0.0
+2015–2019,matched final lengths,3,8,8,37.5
+2015–2019,multiple cutoffs or depths,5,8,8,62.5
+2020–2023,ranking metrics only,2,6,6,33.3
+2020–2023,P/R/F at a specified decision,3,6,6,50.0
+2020–2023,selection basis stated for the proposed rule,2,3,6,66.7
+2020–2023,explicitly reports selection on evaluation data for the proposed rule,1,3,6,33.3
+2020–2023,number of final proposals,2,6,6,33.3
+2020–2023,distribution of final lengths,0,6,6,0.0
+2020–2023,matched final lengths,1,6,6,16.7
+2020–2023,multiple cutoffs or depths,4,6,6,66.7
+2024–2026,ranking metrics only,0,19,19,0.0
+2024–2026,P/R/F at a specified decision,18,19,19,94.7
+2024–2026,selection basis stated for the proposed rule,11,18,19,61.1
+2024–2026,explicitly reports selection on evaluation data for the proposed rule,1,18,19,5.6
+2024–2026,number of final proposals,6,16,19,37.5
+2024–2026,distribution of final lengths,0,19,19,0.0
+2024–2026,matched final lengths,3,17,19,17.6
+2024–2026,multiple cutoffs or depths,7,18,19,38.9
+IR,ranking metrics only,2,9,9,22.2
+IR,P/R/F at a specified decision,4,9,9,44.4
+IR,selection basis stated for the proposed rule,3,4,9,75.0
+IR,explicitly reports selection on evaluation data for the proposed rule,2,4,9,50.0
+IR,number of final proposals,2,9,9,22.2
+IR,distribution of final lengths,0,9,9,0.0
+IR,matched final lengths,4,8,9,50.0
+IR,multiple cutoffs or depths,7,9,9,77.8
+embeddings or supervised learning,ranking metrics only,1,11,11,9.1
+embeddings or supervised learning,P/R/F at a specified decision,9,11,11,81.8
+embeddings or supervised learning,selection basis stated for the proposed rule,4,9,11,44.4
+embeddings or supervised learning,explicitly reports selection on evaluation data for the proposed rule,2,9,11,22.2
+embeddings or supervised learning,number of final proposals,2,10,11,20.0
+embeddings or supervised learning,distribution of final lengths,0,11,11,0.0
+embeddings or supervised learning,matched final lengths,2,10,11,20.0
+embeddings or supervised learning,multiple cutoffs or depths,5,11,11,45.5
+LLM,ranking metrics only,0,8,8,0.0
+LLM,P/R/F at a specified decision,8,8,8,100.0
+LLM,selection basis stated for the proposed rule,6,8,8,75.0
+LLM,explicitly reports selection on evaluation data for the proposed rule,0,8,8,0.0
+LLM,number of final proposals,2,7,8,28.6
+LLM,distribution of final lengths,0,8,8,0.0
+LLM,matched final lengths,1,7,8,14.3
+LLM,multiple cutoffs or depths,2,8,8,25.0
+hybrid (primary technique),ranking metrics only,0,7,7,0.0
+hybrid (primary technique),P/R/F at a specified decision,7,7,7,100.0
+hybrid (primary technique),selection basis stated for the proposed rule,5,7,7,71.4
+hybrid (primary technique),explicitly reports selection on evaluation data for the proposed rule,1,7,7,14.3
+hybrid (primary technique),number of final proposals,4,5,7,80.0
+hybrid (primary technique),distribution of final lengths,0,7,7,0.0
+hybrid (primary technique),matched final lengths,1,7,7,14.3
+hybrid (primary technique),multiple cutoffs or depths,3,6,7,50.0

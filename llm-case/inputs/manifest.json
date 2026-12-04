@@ -1,0 +1,100 @@
+{
+  "encoding": "o200k_base",
+  "projects": {
+    "Derby": {
+      "queries": 390,
+      "capped": 5,
+      "zero_gold": 0,
+      "unique_classes": 1417,
+      "parser_fallbacks": 0
+    },
+    "Dronology": {
+      "queries": 58,
+      "capped": 3,
+      "zero_gold": 1,
+      "unique_classes": 155,
+      "parser_fallbacks": 0
+    },
+    "Drools": {
+      "queries": 183,
+      "capped": 0,
+      "zero_gold": 0,
+      "unique_classes": 1138,
+      "parser_fallbacks": 8
+    },
+    "Groovy": {
+      "queries": 104,
+      "capped": 3,
+      "zero_gold": 0,
+      "unique_classes": 100,
+      "parser_fallbacks": 0
+    },
+    "Infinispan": {
+      "queries": 232,
+      "capped": 2,
+      "zero_gold": 0,
+      "unique_classes": 1393,
+      "parser_fallbacks": 8
+    },
+    "Maven": {
+      "queries": 36,
+      "capped": 1,
+      "zero_gold": 0,
+      "unique_classes": 248,
+      "parser_fallbacks": 0
+    },
+    "Pig": {
+      "queries": 87,
+      "capped": 2,
+      "zero_gold": 0,
+      "unique_classes": 471,
+      "parser_fallbacks": 0
+    },
+    "Seam2": {
+      "queries": 189,
+      "capped": 9,
+      "zero_gold": 0,
+      "unique_classes": 740,
+      "parser_fallbacks": 10
+    },
+    "albergate": {
+      "queries": 17,
+      "capped": 1,
+      "zero_gold": 1,
+      "unique_classes": 48,
+      "parser_fallbacks": 0
+    },
+    "eANCI": {
+      "queries": 139,
+      "capped": 0,
+      "zero_gold": 100,
+      "unique_classes": 55,
+      "parser_fallbacks": 0
+    },
+    "eTour": {
+      "queries": 58,
+      "capped": 7,
+      "zero_gold": 1,
+      "unique_classes": 104,
+      "parser_fallbacks": 1
+    },
+    "iTrust": {
+      "queries": 131,
+      "capped": 4,
+      "zero_gold": 26,
+      "unique_classes": 207,
+      "parser_fallbacks": 0
+    },
+    "smos": {
+      "queries": 67,
+      "capped": 5,
+      "zero_gold": 0,
+      "unique_classes": 87,
+      "parser_fallbacks": 0
+    }
+  },
+  "artifacts": {
+    "prompts.jsonl": "79599571e9850b3ccf528ef87b0681aadd2e3a507dab79bbe487e495916f1e98",
+    "evaluation.jsonl": "3f67ed989160a3484bafdb7a0e10595507688f4bd2c43e6f5565f817749cac0d"
+  }
+}

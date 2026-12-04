@@ -1,0 +1,14 @@
+project,queries,candidates,linked_classes,empty_queries,with_id,eligible_lines,id_pairs,gold_id_pairs,line_pairs,gold_line_pairs
+albergate,17,55,52,1,0,0,0,0,0,0
+eANCI,139,55,55,100,0,1,0,0,0,0
+eTour,58,116,89,1,0,1,0,0,0,0
+iTrust,131,226,87,26,0,131,0,0,0,0
+smos,67,98,67,0,0,0,0,0,0,0
+Derby,390,2200,611,0,4,385,7,1,0,0
+Drools,183,3530,248,0,0,174,0,0,0,0
+Maven,36,786,82,0,2,35,0,0,0,0
+Pig,87,1316,288,0,2,87,0,0,0,0
+Seam2,189,1156,149,0,1,177,0,0,0,0
+Infinispan,232,4105,319,0,3,213,1,1,0,0
+Groovy,104,100,100,0,104,104,0,0,0,0
+Dronology,58,184,177,1,58,0,0,0,0,0
